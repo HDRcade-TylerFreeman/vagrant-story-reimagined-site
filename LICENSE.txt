@@ -1,7 +1,7 @@
 VS Reimagined showcase site
 Copyright (c) 2026 HDRcade (Tyler Freeman). All rights reserved.
 
-This repository is not under the CC0 licence of the VS Reimagined code.
+This repository is not under the licence of the VS Reimagined code.
 
 The screenshots and clips in img/ show the VS Reimagined texture pack, which has its
 own licence: use with VS Reimagined only. Sharing a link to this site is welcome.
